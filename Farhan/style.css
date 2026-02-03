@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+}
+
+nav a {
+  color: #00bcd4;
+  margin-right: 15px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== MAIN BOX ===== */
+.app,
+.about {
+  background: #1e1e1e;
+  padding: 25px;
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+}
+
+/* ===== HEADINGS ===== */
+h1,
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* ===== INPUTS ===== */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* ===== BUTTONS ===== */
+button {
+  width: 100%;
+  padding: 10px;
+  background: #00bcd4;
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #00a0b5;
+}
+
+/* ===== LINKS ===== */
+a {
+  color: #00bcd4;
+}
+
+/* ===== ERROR TEXT ===== */
+#regError,
+#loginError,
+#error {
+  color: red;
+  font-size: 13px;
+  text-align: center;
+  margin-top: 5px;
+}
+
+/* ===== TASK LIST ===== */
+ul {
+  list-style: none;
+  margin-top: 15px;
+}
+
+li {
+  background: #2a2a2a;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+li span {
+  cursor: pointer;
+}
+
+/* ===== DONE TASK ===== */
+li.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* ===== ABOUT PAGE ===== */
+.about p {
+  font-size: 14px;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 400px) {
+  .app,
+  .about {
+    width: 90%;
+  }
+}
